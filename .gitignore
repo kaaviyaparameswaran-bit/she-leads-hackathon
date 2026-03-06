@@ -1,0 +1,61 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Model weights (large binary files) ───────────────────────────────────────
+*.pth
+*.pt
+*.onnx
+*.h5
+*.pkl
+*.bin
+
+# ── Extracted/processed outputs ──────────────────────────────────────────────
+extracted_crops/
+extracted_crops_new/
+processed_*.mp4
+processed_*.png
+*_vari_result.png
+*_full_report.png
+*_health_output*.png
+output_log*.txt
+
+# ── Temporary files ───────────────────────────────────────────────────────────
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+Thumbs.db
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── IDE / editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
+
+# ── Environment / secrets ────────────────────────────────────────────────────
+.env
+*.credentials.json
+service_account*.json
+
+# ── Google Earth Engine cache ────────────────────────────────────────────────
+.config/earthengine/
+
+agoro_project/

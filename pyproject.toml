@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name            = "cropvision"
+version         = "0.1.0"
+description     = "Aerial crop segmentation + health analysis package"
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python",
+    "numpy",
+    "matplotlib",
+    "torch",
+    "torchvision",
+    "segment-anything @ git+https://github.com/facebookresearch/segment-anything.git",
+    "requests",
+    "fastapi",
+    "uvicorn[standard]",
+    "python-multipart",
+]
+
+[project.scripts]
+cropvision-server = "server:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cropvision*"]
